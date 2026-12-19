@@ -1,0 +1,66 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Gmail OAuth credentials and tokens
+credentials.json
+client_secret*.json
+token.json
+token.pickle
+*.pem
+*.key
+secrets/
+
+# Python virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python cache and build files
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+
+# Private email data and attachments
+emails/
+attachments/
+exports/
+*.eml
+*.mbox
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.bak
+
+# Testing and analysis
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local Docker overrides
+docker-compose.override.yml
